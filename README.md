@@ -22,8 +22,8 @@
 
 下载方式：
 
-- **GitHub Release**：本仓库的 [Releases](../../releases) 页可直接下（单文件 < 200MB，无需 LFS）
-- **百度云**：见 Release 说明里的备用链接（国内直连 GitHub 慢时用）
+- **GitHub Release**：<https://github.com/musumppp/sora-rvc-gpt-sovits-musumppp/releases/tag/v1.0.0>（单文件 < 200MB，无需 LFS）
+- 国内直连 GitHub 慢时，可把 Release 链接交给任意 GitHub 加速镜像下载
 
 目录结构：
 
