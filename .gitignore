@@ -1,0 +1,6 @@
+weights/
+*.pth
+*.ckpt
+*.index
+.DS_Store
+Thumbs.db
